@@ -1,6 +1,6 @@
 AWQL is a bash command line tool to request Google Adwords API Reports with AWQL language and print results like mysql command line tool.
 
-# Features
+### Features
 
 * Auto-refreshed the Google access token. 2 ways for this, the classic with the Google oauth2 services and the second, by calling a web service of your choice
 * Save results in CSV files.
